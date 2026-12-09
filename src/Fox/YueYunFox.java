@@ -1,5 +1,6 @@
 package Fox;
 
+import Fox.content.blocks.Ores;
 import Fox.content.item.Items;
 import arc.util.*;
 import mindustry.Vars;
@@ -17,5 +18,6 @@ public class YueYunFox extends Mod{
         meta = loaded.meta;
         Log.info("——["+meta.name+"]"+meta.displayName+"|"+meta.version+" 开始加载——");
         Items.load();
+        Ores.load();
     }
 }
